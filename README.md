@@ -17,7 +17,7 @@
 ## Установка зависимостей
 
 ```bash
-pip install aioboto3 aiofiles
+pip install aioboto3 aiofiles pydantic pydantic-settings
 ```
 
 ## Настройка доступа
@@ -27,10 +27,10 @@ pip install aioboto3 aiofiles
 - Создайте статический ключ доступа (Access Key ID + Secret Access Key).
 
 ### Рекомендуется хранить ключи в переменных окружения или .env:
-`envS3_KEY_ID=YOUR_ACCESS_KEY_ID
-S3_SECRET_KEY=YOUR_SECRET_ACCESS_KEY
-S3_URL=https://storage.yandexcloud.net
-S3_BUCKET_NAME=your-bucket-name`
+`S3__KEY_ID=your_access_key_id
+S3__SECRET_KEY=your_secret_access_key
+S3__URL=https://storage.yandexcloud.net
+S3__BUCKET_NAME=your-bucket-name`
 
 ## Пример использования
 
